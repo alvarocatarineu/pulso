@@ -1,8 +1,8 @@
 # PRD de Pulso (versión aprobada)
 
-27-12-2026 · Capítulo 3 del libro. Aprobado el 27-12-2026. Parte de la idea aprobada el 26-12-2026.
+27-12-2026 · Capítulo 3 del libro. Aprobado el 27-12-2026. Parte de la idea aprobada el 26-12-2026. Actualizado el 27-12-2026 con el diseño aprobado (capítulo 4): apartado 4.6.
 
-**Para Claude Code:** este documento dice qué debe hacer la primera versión. El apartado 4 fija qué hay en cada pantalla y cómo se usa; los colores, la tipografía y el estilo se definen en la fase de diseño. No añadas funciones que no estén aquí: si falta algo, pregunta. La persona no es programadora, así que explícale las cosas en español y sin jerga.
+**Para Claude Code:** este documento dice qué debe hacer la primera versión. El apartado 4 fija qué hay en cada pantalla y cómo se usa; los colores, las letras y el estilo están en el apartado 4.6. Si el dibujo y este documento se contradicen, no elijas por tu cuenta: pregunta. No añadas funciones que no estén aquí: si falta algo, pregunta. La persona no es programadora, así que explícale las cosas en español y sin jerga.
 
 ## 1. Resumen
 Pulso es una caja de ritmos que se abre en el navegador del ordenador. Permite crear cuatro sonidos de percusión, componer con ellos un ritmo electrónico de 8 compases y descargar un audio cerrado, listo para enviar o para colocar en un vídeo.
@@ -98,13 +98,13 @@ Un **flujo de usuario** es el camino que sigue la persona para conseguir algo: q
 +----------------------------------------------------------------+
 ```
 
-El dibujo indica qué hay y en qué orden, no el aspecto final. Abajo se ven los controles de un sonido cada vez: se elige pulsando su nombre en la cuadrícula, que tiene aspecto de botón y queda resaltado. Marcar casillas de otra fila no cambia el sonido elegido. Al abrir Pulso está elegido el bombo.
+El dibujo indica qué hay y en qué orden; el aspecto final está en el apartado 4.6. Abajo se ven los controles de un sonido cada vez: se elige pulsando su nombre en la cuadrícula, que tiene aspecto de botón y queda resaltado. Marcar casillas de otra fila no cambia el sonido elegido. Al abrir Pulso está elegido el bombo.
 
 **B. Mis ritmos.** Panel que se abre sobre la pantalla principal, con la lista de ritmos (el abierto, resaltado) y «Nuevo ritmo». Aparte, abajo, están «Guardar copia de seguridad» y «Recuperar copia», con una frase que aclara que sirven para no perder los ritmos o pasarlos a otro navegador, no para compartir audio.
 
 **C. Descargar audio.** Ventana pequeña con el nombre, que se puede cambiar, las repeticiones y la duración.
 
-**D. Avisos.** Los que piden una decisión (borrar) aparecen en el centro. Los informativos aparecen en un lado y no interrumpen. Los de error dicen qué ha pasado y qué se puede hacer.
+**D. Avisos.** Los que piden una decisión (borrar) aparecen en el centro. Los informativos aparecen arriba, en la cabecera, y no interrumpen ni tapan ningún control. Los de error dicen qué ha pasado y qué se puede hacer.
 
 ### 4.3 Flujos de usuario
 
@@ -165,6 +165,59 @@ El dibujo indica qué hay y en qué orden, no el aspecto final. Abajo se ven los
 ### 4.5 Contenido inicial
 **Ritmo de ejemplo**, igual en los 8 compases y a 120 BPM: bombo en las casillas 1, 5, 9 y 13; palmada en la 5 y la 13; platillo en la 3, 7, 11 y 15; caja vacía.
 
+### 4.6 Diseño visual
+**Diseño aprobado el 27-12-2026:** [Diseño de Pulso, en Claude Design](https://claude.ai/artifact/KF5FPmt3XkGyzhBRLBMkuQ). Es privado: solo se abre con la cuenta de su dueño o con su permiso. Por eso las reglas de estilo se copian aquí.
+
+La lámina 1 es una maqueta en la que funcionan los botones, pero no suena, no guarda y no descarga. Sirve para ver el aspecto y el manejo; la aplicación se construye aparte.
+
+**Láminas y dónde se explica cada una**
+
+| Lámina | Qué muestra | Apartados |
+|---|---|---|
+| 1. [Pantalla principal](https://claude.ai/artifact/KF5FPmt3XkGyzhBRLBMkuQ#artboard-Main) | El ritmo de ejemplo, parado | 3.1 a 3.4, 4.2 A |
+| 2. [Mientras suena](https://claude.ai/artifact/KF5FPmt3XkGyzhBRLBMkuQ#artboard-Sonando) | Compás y columna que suenan | 3.3 |
+| 3. [Ritmo nuevo](https://claude.ai/artifact/KF5FPmt3XkGyzhBRLBMkuQ#artboard-RitmoNuevo) | Cuadrícula vacía con su frase | 4.1, flujo 2 |
+| 4. [Mis ritmos](https://claude.ai/artifact/KF5FPmt3XkGyzhBRLBMkuQ#artboard-MisRitmos) | Lista y copia de seguridad | 3.4, 4.2 B |
+| 5. [Copiar en…](https://claude.ai/artifact/KF5FPmt3XkGyzhBRLBMkuQ#artboard-Copiar) | Elección de compases | 3.1 |
+| 6. [Vaciar](https://claude.ai/artifact/KF5FPmt3XkGyzhBRLBMkuQ#artboard-Vaciar) | Un compás o todo el ritmo | 3.1 |
+| 7. [Descargar audio](https://claude.ai/artifact/KF5FPmt3XkGyzhBRLBMkuQ#artboard-Descargar) | Nombre, repeticiones y duración | 3.5, 4.2 C |
+| 8. [Audio descargado](https://claude.ai/artifact/KF5FPmt3XkGyzhBRLBMkuQ#artboard-Descargado) | Aviso informativo | 4.2 D, flujo 5 |
+| 9. [Borrar un ritmo](https://claude.ai/artifact/KF5FPmt3XkGyzhBRLBMkuQ#artboard-Borrar) | Pregunta antes de borrar | 4.2 D, flujo 8 |
+| 10. [El navegador no deja guardar](https://claude.ai/artifact/KF5FPmt3XkGyzhBRLBMkuQ#artboard-SinGuardar) | Aviso que no desaparece | 5 |
+| 11. [Abierto en otra pestaña](https://claude.ai/artifact/KF5FPmt3XkGyzhBRLBMkuQ#artboard-OtraPestana) | Aviso con «Reintentar» | 5 |
+| 12. [Colores, letras y formas](https://claude.ai/artifact/KF5FPmt3XkGyzhBRLBMkuQ#artboard-Guia) | Guía de estilo | 4.6 |
+
+**Colores**
+
+| Nombre | Código | Uso |
+|---|---|---|
+| Mango | #FFB32C | Solo lo que suena ahora y el botón «Parar» |
+| Mango claro | #FFE3AE | Casillas vacías de la columna que suena |
+| Índigo | #2C2FB0 | Golpes, lo elegido y botones principales |
+| Tinta | #1A1D45 | Textos y fondo de los avisos informativos |
+| Tinta suave | #3F4570 | Textos secundarios |
+| Niebla | #DCE3F1 | Fondo de la aplicación |
+| Papel | #F8FAFE | Zonas de trabajo, paneles y ventanas |
+| Casillas | #E6EBF7 y #CFD8EE | Se alternan de 4 en 4, para reconocer los pulsos |
+| Borde | #7C88B4 | Bordes de casillas y botones |
+| Granate | #A3213B | Borrar y errores |
+
+**Forma de cada sonido:** bombo, círculo; caja, cuadrado; platillo, rombo; palmada, dos triángulos enfrentados. Se usan en la cuadrícula, en los nombres y en los controles.
+
+**Letras:** Bricolage Grotesque para los títulos y Atkinson Hyperlegible Next para lo demás, con un tamaño mínimo de 14 píxeles.
+
+**Detalles que concreta el diseño**
+- El nombre «Pulso» aparece arriba a la izquierda, antes de «Mis ritmos».
+- El mapa escribe «Abierto» y «Suena» en el compás correspondiente, además de cambiar su aspecto.
+- Las columnas van numeradas del 1 al 16.
+- Los cuatro controles de sonido muestran su valor, de 0 a 100. Los valores iniciales del dibujo son provisionales: se ajustan de oído al construir.
+- «Mis ritmos» muestra cuándo se usó cada ritmo por última vez y su velocidad. Cambiar el nombre, duplicar y borrar son iconos.
+- «Copiar en…» y «Vaciar» se abren junto a su botón. «Descargar audio» y las preguntas, en el centro.
+- Los avisos informativos salen en la cabecera, entre el nombre del ritmo y «Guardado automático». Se pueden cerrar y desaparecen a los 8 segundos. Mientras se ven, un nombre muy largo se acorta con puntos suspensivos.
+- La pantalla principal cabe en 628 píxeles de alto, para dejar sitio a las barras del navegador en una pantalla de 1366 × 768. Si hay más altura, crecen las casillas.
+
+**Sin lámina propia:** copia recuperada, copia dañada, fallo al reproducir o preparar el audio, y descarga de un ritmo vacío. Siguen el mismo estilo; los textos salen del apartado 5 y del flujo 9.
+
 ## 5. Qué pasa si algo falla
 | Situación | Qué hace Pulso |
 |---|---|
@@ -224,4 +277,5 @@ Estas pruebas las hace la persona y contesta «pasa» o «no pasa». Claude Code
 - **Escuchar:** de 60 a 180 BPM, con inicio en 120; se puede repetir un solo compás, y así empieza un ritmo nuevo; reproducir empieza por el compás abierto; la vista no salta sola y el mapa indica cuál suena; barra espaciadora; ritmo de ejemplo la primera vez.
 - **Guardar:** en el navegador (Chrome o Edge), con copia de seguridad.
 - **Audio:** WAV; 1, 2 o 4 repeticiones; termina justo al acabar el último compás.
+- **Diseño:** aprobado el de Claude Design, con su estilo (apartado 4.6).
 - **Validar:** ocho pruebas, con 15 minutos como máximo para la final. Todas deben pasar.
