@@ -1,0 +1,67 @@
+/* Las medidas van en :where para que cada ventana pueda cambiarlas con una sola clase. */
+.ventana {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  outline: none;
+}
+
+.ventana:focus-visible {
+  outline: none;
+}
+
+:where(.junto) {
+  position: absolute;
+  z-index: 5;
+  top: 48px;
+  right: 0;
+  gap: 8px;
+  padding: 16px;
+  border-radius: 12px;
+  background: var(--blanco);
+  box-shadow:
+    0 0 0 1px var(--borde),
+    0 16px 40px rgba(26, 29, 69, 0.28);
+}
+
+/* Si la ventana del navegador es pequeña, se desplaza el fondo entero. */
+.fondo {
+  position: fixed;
+  inset: 0;
+  z-index: 8;
+  display: grid;
+  overflow: auto;
+}
+
+.velo {
+  position: fixed;
+  inset: 0;
+  background: rgba(26, 29, 69, 0.5);
+}
+
+/* Una pregunta sobre otra ventana no vuelve a oscurecer: se distingue por su sombra. */
+.fondo ~ .fondo > .velo {
+  background: transparent;
+}
+
+:where(.centro) {
+  position: relative;
+  margin: auto;
+  width: 480px;
+  gap: 12px;
+  padding: 28px;
+  border-radius: 16px;
+  background: var(--papel);
+}
+
+:where(.panel) {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 520px;
+  overflow-y: auto;
+  gap: 16px;
+  padding: 20px 24px;
+  background: var(--papel);
+}

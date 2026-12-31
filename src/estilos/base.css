@@ -1,0 +1,97 @@
+/* Colores y letras del PRD, apartado 4.6. Si cambian, cambia también la prueba de estilos. */
+:root {
+  --mango: #ffb32c;
+  --mango-claro: #ffe3ae;
+  --indigo: #2c2fb0;
+  --tinta: #1a1d45;
+  --tinta-suave: #3f4570;
+  --niebla: #dce3f1;
+  --papel: #f8fafe;
+  --casilla-a: #e6ebf7;
+  --casilla-b: #cfd8ee;
+  --borde: #7c88b4;
+  --granate: #a3213b;
+  /* Texto sobre índigo y fondo de las ventanas. */
+  --blanco: #ffffff;
+
+  --letra-titulos: "Bricolage Grotesque Variable", "Segoe UI", sans-serif;
+  --letra-texto: "Atkinson Hyperlegible Next Variable", "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: var(--niebla);
+  color: var(--tinta);
+  font-family: var(--letra-texto);
+  font-size: 16px;
+  line-height: 1.3;
+}
+
+h1,
+h2 {
+  font-family: var(--letra-titulos);
+}
+
+button,
+input {
+  font-family: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled,
+button[aria-disabled="true"] {
+  cursor: default;
+  opacity: 0.5;
+}
+
+button:not(:disabled, [aria-disabled="true"]):hover {
+  filter: brightness(0.95);
+}
+
+:focus-visible {
+  outline: 3px solid var(--tinta);
+  outline-offset: 2px;
+}
+
+/* El botón secundario, igual en toda la aplicación. */
+.boton {
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  background: var(--papel);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+input[type="range"] {
+  appearance: none;
+  width: 100%;
+  height: 28px;
+  margin: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"]::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 3px;
+  background: var(--borde);
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  appearance: none;
+  width: 16px;
+  height: 26px;
+  margin-top: -10px;
+  border: 2px solid var(--papel);
+  border-radius: 5px;
+  background: var(--indigo);
+  box-shadow: 0 0 0 1px var(--indigo);
+}
+
+input[type="number"]::-webkit-inner-spin-button {
+  appearance: none;
+}

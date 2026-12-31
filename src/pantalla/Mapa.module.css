@@ -1,0 +1,48 @@
+.mapa {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.tarjeta {
+  height: 60px;
+  box-sizing: border-box;
+  padding: 5px 10px 7px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  background: var(--papel);
+  text-align: left;
+}
+
+.tarjeta[aria-current="true"] {
+  border: 3px solid var(--indigo);
+}
+
+.tarjeta[data-suena] {
+  background: var(--mango);
+}
+
+.rotulos {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.estado {
+  font-weight: 600;
+}
+
+.guia {
+  fill: var(--borde);
+  opacity: 0.45;
+}
+
+.golpes {
+  fill: var(--indigo);
+}

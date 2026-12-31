@@ -1,0 +1,15 @@
+.pantalla {
+  position: relative;
+  min-width: 1180px;
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: 0 24px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Por dentro: por fuera, el contorno quedaría fuera de la ventana y no se vería. */
+.pantalla:focus-visible {
+  outline-offset: -3px;
+}

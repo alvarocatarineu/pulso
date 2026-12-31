@@ -1,0 +1,184 @@
+.panel h2 {
+  margin: 0;
+  font-weight: 700;
+}
+
+.titulo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.titulo h2 {
+  font-size: 28px;
+}
+
+.titulo button,
+.icono {
+  width: 44px;
+  height: 44px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+}
+
+.icono {
+  border-radius: 6px;
+}
+
+.nuevo {
+  height: 48px;
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--indigo);
+  color: var(--blanco);
+  font-size: 17px;
+  font-weight: 600;
+}
+
+/* El relleno y su margen negativo dejan sitio al contorno del foco, que si no se recorta. */
+.lista {
+  flex: 1;
+  /* Con poca altura (200 % de zoom) se desplaza el panel entero en vez de quedarse sin lista. */
+  min-height: 140px;
+  overflow-y: auto;
+  margin: -5px;
+  padding: 5px;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.fila {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 4px 6px 4px 4px;
+  border: 1px solid color-mix(in srgb, var(--borde) 50%, var(--papel));
+  border-radius: 8px;
+}
+
+.fila[data-abierto] {
+  border: 2px solid var(--indigo);
+  background: var(--casilla-b);
+}
+
+.abrir {
+  flex: 1;
+  min-width: 0;
+  min-height: 52px;
+  padding: 4px 10px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  text-align: left;
+}
+
+.abrir span {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.abrir span:first-child {
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.abrir span:last-child {
+  font-size: 14px;
+  color: var(--tinta-suave);
+}
+
+.fila input {
+  flex: 1;
+  min-width: 0;
+  height: 44px;
+  margin: 4px;
+  padding: 0 10px;
+  border: 2px solid var(--indigo);
+  border-radius: 6px;
+  background: var(--blanco);
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.copia {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 16px;
+  border-top: 1px solid var(--borde);
+}
+
+.copia p {
+  margin: 0;
+  font-size: 15px;
+  color: var(--tinta-suave);
+}
+
+.copia div {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.copia button {
+  height: 44px;
+  font-size: 15px;
+}
+
+.pregunta {
+  width: 440px;
+  box-shadow:
+    0 0 0 1px var(--borde),
+    0 16px 40px rgba(26, 29, 69, 0.35);
+}
+
+.pregunta h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.pregunta p {
+  margin: 0;
+  font-size: 17px;
+}
+
+.pregunta div {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.pregunta button {
+  height: 48px;
+  padding: 0 18px;
+}
+
+.pregunta .borrar {
+  padding: 0 20px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--granate);
+  color: var(--blanco);
+  font-size: 16px;
+  font-weight: 600;
+}

@@ -1,0 +1,114 @@
+.cabecera {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 60px;
+}
+
+.marca {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.ritmos {
+  height: 44px;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.nombre {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+}
+
+.nombre input {
+  max-width: 100%;
+  box-sizing: border-box;
+  height: 44px;
+  padding: 0 8px;
+  border: 1px solid transparent;
+  border-bottom: 2px dotted var(--borde);
+  border-radius: 4px;
+  background: transparent;
+  font-size: 22px;
+  font-weight: 700;
+  text-overflow: ellipsis;
+}
+
+.guardado {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--tinta-suave);
+  white-space: nowrap;
+}
+
+.noGuarda {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 4px 4px 4px 14px;
+  border: 2px solid var(--granate);
+  border-radius: 8px;
+  background: var(--papel);
+  font-size: 15px;
+  white-space: nowrap;
+}
+
+.noGuarda button {
+  height: 40px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--granate);
+  color: var(--blanco);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.descargar {
+  height: 44px;
+  padding: 0 18px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--indigo);
+  color: var(--blanco);
+  font-size: 16px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/*
+ * «No deja guardar» y otro aviso a la vez no caben a lo ancho: el primero pasa a dos líneas para
+ * que el nombre del ritmo siga a la vista.
+ */
+.cabecera:has(> [data-aviso]) .noGuarda {
+  white-space: normal;
+}
+
+.cabecera:has(> [data-aviso]) .noGuarda strong {
+  width: 8.5em;
+}
+
+.cabecera:has(> [data-aviso]) .noGuarda button {
+  width: 10.5em;
+  line-height: 17px;
+}
+
+.cabecera:has(> [data-aviso]):has(> .noGuarda) .nombre {
+  min-width: 130px;
+}
+
+.cabecera:has(> .noGuarda) > [data-aviso] {
+  min-width: 260px;
+}

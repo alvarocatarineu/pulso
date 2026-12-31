@@ -1,0 +1,101 @@
+.barra {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.reproducir {
+  width: 164px;
+  flex: none;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: 0;
+  border-radius: 26px;
+  background: var(--indigo);
+  color: var(--blanco);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.reproducir[data-sonando] {
+  background: var(--mango);
+  color: var(--tinta);
+}
+
+.rotulo {
+  font-weight: 600;
+}
+
+.velocidad {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.velocidad input[type="range"] {
+  width: 140px;
+}
+
+.velocidad input[type="number"] {
+  width: 68px;
+  height: 44px;
+  box-sizing: border-box;
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  background: var(--papel);
+  text-align: center;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.unidad {
+  color: var(--tinta-suave);
+}
+
+.repetir {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.modos {
+  display: flex;
+  padding: 3px;
+  gap: 3px;
+  border: 1px solid var(--borde);
+  border-radius: 10px;
+  background: var(--papel);
+}
+
+.modos button {
+  height: 40px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 7px;
+  background: var(--papel);
+  font-size: 16px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.modos button[aria-pressed="true"] {
+  background: var(--indigo);
+  color: var(--blanco);
+}
+
+.historial {
+  margin-left: auto;
+  display: flex;
+  gap: 8px;
+}
+
+.historial button {
+  height: 44px;
+  padding: 0 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}

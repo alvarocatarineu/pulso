@@ -1,0 +1,111 @@
+/* Medidas de la lámina 7. */
+.descargar {
+  gap: 20px;
+}
+
+.descargar h2 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.campo label,
+.veces legend {
+  font-weight: 600;
+}
+
+.campo input {
+  height: 48px;
+  box-sizing: border-box;
+  padding: 0 12px;
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  background: var(--blanco);
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.campo span {
+  font-size: 14px;
+  color: var(--tinta-suave);
+}
+
+.veces {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.veces legend {
+  margin-bottom: 6px;
+  padding: 0;
+}
+
+.veces div {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.veces button {
+  height: 64px;
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  background: var(--papel);
+  font-size: 15px;
+}
+
+.veces button[aria-pressed="true"] {
+  background: var(--indigo);
+  color: var(--blanco);
+}
+
+.veces strong {
+  display: block;
+  font-size: 18px;
+}
+
+.resumen,
+.problema {
+  margin: 0;
+  font-size: 15px;
+}
+
+.resumen {
+  color: var(--tinta-suave);
+}
+
+.problema {
+  padding: 10px 14px;
+  border: 2px solid var(--granate);
+  border-radius: 8px;
+}
+
+.acciones {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.acciones button {
+  height: 48px;
+  padding: 0 18px;
+}
+
+.acciones .principal {
+  min-width: 130px;
+  padding: 0 22px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--indigo);
+  color: var(--blanco);
+  font-size: 16px;
+  font-weight: 600;
+}

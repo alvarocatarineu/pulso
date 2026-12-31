@@ -1,0 +1,2 @@
+# Mismo final de línea en Windows y en GitHub, para que el formato no dé falsos avisos
+* text=auto eol=lf

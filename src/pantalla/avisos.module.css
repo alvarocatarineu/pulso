@@ -1,0 +1,55 @@
+/* Queda por encima del velo de las ventanas, para que se lea con un panel abierto. */
+.aviso {
+  position: relative;
+  z-index: 12;
+  flex: 0 1 390px;
+  min-width: 300px;
+  min-height: 60px;
+  box-sizing: border-box;
+  padding: 4px 4px 4px 14px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  border-radius: 10px;
+  background: var(--tinta);
+  color: var(--blanco);
+  font-size: 14px;
+  line-height: 17px;
+}
+
+.aviso[data-error="true"] {
+  /* Lo que ocupa el borde se quita del relleno, para que mida lo mismo que los demás. */
+  padding: 2px 2px 2px 12px;
+  border: 2px solid var(--granate);
+  background: var(--papel);
+  color: var(--tinta);
+}
+
+.aviso div {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.aviso strong {
+  display: block;
+  font-size: 15px;
+}
+
+.aviso button {
+  width: 40px;
+  height: 40px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+}
+
+.aviso button:focus-visible {
+  outline-color: currentColor;
+  outline-offset: -3px;
+}

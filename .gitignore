@@ -16,6 +16,13 @@ build/
 coverage/
 .cache/
 
+# Resultados de las pruebas en el navegador
+test-results/
+playwright-report/
+
+# Copia del diseño: es privado y este repositorio es público
+referencia/
+
 # Archivos temporales y registros
 *.log
 *.tmp

@@ -1,0 +1,15 @@
+.vaciar {
+  width: 300px;
+}
+
+.vaciar button {
+  height: 44px;
+  padding: 0 14px;
+  text-align: left;
+}
+
+.vaciar p {
+  margin: 4px 0 0;
+  font-size: 15px;
+  color: var(--tinta-suave);
+}

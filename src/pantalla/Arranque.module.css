@@ -1,0 +1,31 @@
+.ventana h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.ventana p {
+  margin: 0;
+  font-size: 17px;
+}
+
+.pie {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.pie button {
+  flex: none;
+  height: 48px;
+  padding: 0 22px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--indigo);
+  color: var(--blanco);
+  font-size: 16px;
+  font-weight: 600;
+}
